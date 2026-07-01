@@ -1,19 +1,26 @@
 # Concept Fable / 寓言解惑
 
-## 中文
+把难懂概念讲成一篇真的想读下去的中文故事。
 
-`concept-fable` 是一个同时适配 Codex 和 Claude Code 的 agent skill，用来把晦涩概念、新兴专业名词、系统设计思想、算法机制或难读的代码逻辑，讲成一个有趣、通俗、娓娓道来的中文寓言故事。
+`concept-fable` 是一个兼容 Codex 和 Claude Code 的 agent skill。它适合解释抽象概念、新兴技术词、系统设计、算法机制、业务规则、架构取舍，甚至一段绕来绕去的代码逻辑。
 
-它的核心不是“硬编一个比喻”，而是先调研和还原真实机制，再写一个温柔奇趣、带现代童话感的故事。故事可以更长、更生动，也可以通过角色、关键瞬间、物件或反复出现的规则，在接近结尾时自然揭开真相。故事之后会补充清晰解释，把寓言和原概念一一扣上。
+它不是把概念硬套进“某座城市里有一群分工明确的人”。最新版会先抓住真实机制，再挑一个更贴合的故事世界：极地科考日志、深海黑匣子、太空站故障夜、悬疑旅馆密室、失忆侦探案卷、午夜便利店、旧胶片修复、赛博朋克记忆市场、神话铸剑仪式……故事读起来有悬念、有画面，最后再把谜底和概念一一扣上。
 
-### 适合场景
+## 它会怎么讲
 
-- 想弄懂一个抽象、晦涩或难以入口的概念。
-- 想理解一个新兴技术词、专业名词或产品机制。
-- 想把复杂代码逻辑、架构流程、系统设计讲得更容易记住。
-- 想把技术、业务或科学原理讲成别人愿意读下去的故事。
+- 先弄清真实机制：关键角色、输入输出、约束、失败模式和常见误解。
+- 再选择故事包：题材、类型、冲突、情绪钩子和揭晓方式。
+- 避开万能模板：默认不使用城市、工坊、办公室、流水线式比喻。
+- 最后给出结构化解释：`寓言故事`、`谜底揭开`、`对应关系`、`通俗解释`、`一句话带走`。
 
-### 安装到 Codex
+## 适合场景
+
+- “这个概念我看定义能看懂，但记不住。”
+- “这个系统机制太抽象，想要一个能讲给别人听的版本。”
+- “这段代码或架构流程很绕，希望先建立直觉。”
+- “我不想要干巴巴的教科书解释，想要一个有趣但不失真的故事。”
+
+## 安装到 Codex
 
 把仓库 clone 到 Codex 的个人 skills 目录：
 
@@ -27,7 +34,7 @@ git clone git@github.com:ZxyGjwl/concept-fable-skill.git ~/.codex/skills/concept
 [$concept-fable] 用寓言故事讲清楚零知识证明
 ```
 
-### 安装到 Claude Code
+## 安装到 Claude Code
 
 Claude Code 会从 `~/.claude/skills/<skill-name>/SKILL.md` 发现个人 skill。
 
@@ -43,7 +50,7 @@ git clone git@github.com:ZxyGjwl/concept-fable-skill.git ~/.claude/skills/concep
 /concept-fable 用寓言故事讲清楚向量数据库
 ```
 
-本仓库也内置了 Claude Code 项目级 skill 副本：
+本仓库也内置 Claude Code 项目级 skill 镜像：
 
 ```text
 .claude/skills/concept-fable/SKILL.md
@@ -51,7 +58,7 @@ git clone git@github.com:ZxyGjwl/concept-fable-skill.git ~/.claude/skills/concep
 
 因此当这个仓库本身作为 Claude Code 项目打开时，也可以被 Claude Code 发现。
 
-### 仓库结构
+## 仓库结构
 
 ```text
 .
@@ -68,28 +75,38 @@ git clone git@github.com:ZxyGjwl/concept-fable-skill.git ~/.claude/skills/concep
                 └── storycraft.md
 ```
 
-### 说明
+## 兼容性说明
 
 - `SKILL.md` 和 `references/storycraft.md` 是核心 skill 文件。
 - `agents/openai.yaml` 是 Codex 的 UI 元数据。
 - `.claude/skills/concept-fable/` 是 Claude Code 项目级发现用的镜像副本。
+- 根目录 skill 与 Claude Code 镜像保持同步，避免不同入口读到不同版本。
 
 ---
 
 ## English
 
-`concept-fable` is an agent skill for both Codex and Claude Code. It explains obscure concepts, emerging professional terms, system design ideas, algorithms, and hard-to-read code logic through vivid Chinese fables.
+`concept-fable` is an agent skill for Codex and Claude Code that turns difficult ideas into vivid Chinese fables.
 
-The skill does not simply decorate an explanation with a metaphor. It first researches and reconstructs the real mechanism, then writes a warm, immersive, modern-fairy-tale-style fable. The story can be longer and more atmospheric, and the truth may emerge naturally through a character, a decisive moment, a meaningful object, or a repeated rule near the end. After the story, the skill explains the concept plainly and maps the fable back to the original idea.
+It is useful for abstract concepts, emerging technical terms, system design ideas, algorithms, business mechanisms, architecture tradeoffs, and hard-to-read code paths. Instead of forcing every topic into the same city, workshop, or office metaphor, the latest version chooses a story world that matches the real mechanism: polar expedition logs, deep-sea black boxes, space-station emergencies, sealed hotel mysteries, forgotten detective files, midnight convenience stores, restored film reels, cyberpunk memory markets, mythic forging rituals, and more.
 
-### Use Cases
+The result is story first, explanation second: a readable fable with tension and payoff, followed by a clear reveal, story-to-concept mapping, plain explanation, and one-line takeaway.
 
-- Understand abstract, obscure, or hard-to-enter concepts.
-- Explain emerging technical terms, professional vocabulary, or product mechanisms.
-- Turn complex code logic, architecture flows, or system designs into memorable stories.
-- Teach technical, business, or scientific ideas in a way people actually want to read.
+## What It Does
 
-### Install For Codex
+- Researches or reconstructs the real mechanism before storytelling.
+- Chooses a fitting narrative package: genre, engine, emotional hook, theme, and reveal mode.
+- Avoids generic city/workshop/process metaphors by default.
+- Answers with `寓言故事`, `谜底揭开`, `对应关系`, `通俗解释`, and `一句话带走`.
+
+## Use Cases
+
+- You understand a definition, but cannot remember the idea.
+- You need a shareable explanation for a complex system or mechanism.
+- You want intuition before reading dense code or architecture details.
+- You want an explanation that is fun without becoming inaccurate.
+
+## Install For Codex
 
 Clone this repository into your personal Codex skills directory:
 
@@ -103,7 +120,7 @@ Then start a new Codex thread or refresh your session. You can invoke it explici
 [$concept-fable] Explain zero-knowledge proofs through a vivid fable.
 ```
 
-### Install For Claude Code
+## Install For Claude Code
 
 Claude Code discovers personal skills from `~/.claude/skills/<skill-name>/SKILL.md`.
 
@@ -119,7 +136,7 @@ Then invoke it directly in Claude Code:
 /concept-fable Explain vector databases through a vivid fable.
 ```
 
-This repository also includes a project-level Claude Code copy at:
+This repository also includes a project-level Claude Code mirror at:
 
 ```text
 .claude/skills/concept-fable/SKILL.md
@@ -127,7 +144,7 @@ This repository also includes a project-level Claude Code copy at:
 
 That makes the skill discoverable when this repository itself is opened as a Claude Code project.
 
-### Structure
+## Structure
 
 ```text
 .
@@ -144,8 +161,9 @@ That makes the skill discoverable when this repository itself is opened as a Cla
                 └── storycraft.md
 ```
 
-### Notes
+## Compatibility Notes
 
 - `SKILL.md` and `references/storycraft.md` are the core skill files.
 - `agents/openai.yaml` is Codex UI metadata.
 - `.claude/skills/concept-fable/` mirrors the core files for Claude Code project-level discovery.
+- The root skill and Claude Code mirror stay synchronized so both entry points expose the same behavior.

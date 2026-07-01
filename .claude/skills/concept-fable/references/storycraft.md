@@ -4,11 +4,39 @@ Use this reference when a concept fable needs stronger narrative shape, better m
 
 ## Story Shape
 
-- Begin with a small concrete problem: a town has a strange rule, a shop cannot find its goods, a child cannot prove something, a machine keeps forgetting, a bridge only opens under certain conditions.
+- Begin with a specific disturbance: the polar radio repeats tomorrow's weather, a court witness proves something without saying what they saw, a sealed film reel changes every time it is opened, a station clock skips only one passenger, a lab culture survives by breaking an obvious rule.
 - Let the rule of the world embody the concept. The story should not need lectures to make sense.
 - Build toward a moment where the hidden mechanism becomes visible through action.
 - Give the story enough room when needed: a few scenes, a recurring motif, a small misunderstanding, and a consequence that changes how the reader sees the earlier details.
 - Reveal the concept after the emotional or practical resolution, then explain the mapping.
+
+## Choosing a Story Engine
+
+Do not choose a setting first and then fill it with roles. Choose the concept's hidden movement, then pick a story engine that naturally moves the same way.
+
+| Real mechanism | Useful story engine |
+|---|---|
+| Hidden state, logs, debugging | mystery dossier, forensic reconstruction, lost expedition notes |
+| Trust, proof, permissions | courtroom trial, sealed ritual, masked negotiation |
+| Queueing, scheduling, backpressure | last train, emergency room night shift, stage entrance timing |
+| Distributed coordination | space mission, synchronized performance, storm rescue |
+| Abstraction, encapsulation | magic cabinet, dream room, instrument whose inside must stay unseen |
+| Optimization and tradeoff | cooking contest, expedition packing, limited oxygen repair |
+| Randomness, probability, sampling | observatory, card table, weather station |
+| Transformation or compilation | forge, film development room, translation ceremony |
+| Persistence, versioning, cache | seed vault, restored archive, layered geology |
+| Security and privacy | memory market, locked evidence bag, anonymous witness |
+
+## Genre Moves
+
+- **Suspense**: open with an impossible fact, delay the explanation, let clues accumulate.
+- **Fairy tale or legend**: give the world one memorable rule, then show the cost of misunderstanding it.
+- **Science fiction**: make constraints physical: oxygen, orbit, signal delay, radiation, limited power.
+- **Comedy**: let a small false assumption repeat and grow until the real rule becomes obvious.
+- **Historical chronicle**: use letters, ship logs, court records, or expedition notes to reveal the mechanism piece by piece.
+- **Natural science**: make the concept feel like a phenomenon with layers, feedback, adaptation, and scale.
+- **Noir or detective**: follow traces, contradictions, and witnesses until the invisible system appears.
+- **Mythic quest**: make each trial correspond to a constraint, not to a random decorative obstacle.
 
 ## Reveal Modes
 
@@ -19,13 +47,23 @@ Use this reference when a concept fable needs stronger narrative shape, better m
 
 ## Useful Mapping Patterns
 
-- Abstract state or memory: libraries, gardens, workshops, ledgers, maps, weather rooms, kitchens, train stations.
+- Abstract state or memory: archives, dream rooms, fossil layers, sealed jars, maps, weather stations, diaries, instrument panels.
 - Verification without disclosure: sealed boxes, masked judges, secret recipes, locked rooms, riddles that prove knowledge without exposing it.
-- Search and retrieval: lantern keepers, scent trails, librarians, markets, constellations, matching songs.
-- Distributed systems: villages, messenger routes, councils, harbor masters, clocks, festivals with strict timing.
-- Optimization and tradeoffs: tailors, bakers, bridge builders, orchard keepers, traveling merchants.
+- Search and retrieval: constellations, matching songs, evidence tags, index cards, archive ladders, sonar pings, annotated maps.
+- Distributed systems: spacecraft modules, synchronized musicians, rescue teams under radio delay, research stations, convoy signals, ritual timing.
+- Optimization and tradeoffs: expedition packs, recipe constraints, oxygen budgets, lens grinding, limited-stage performances.
 - Security and permissions: keys, gates, stamps, invitations, masks, contracts, trusted messengers.
-- Code logic: couriers, assembly lines, kitchens, stage crews, clockwork towns, paperwork offices.
+- Code logic: stage cues, clockwork music boxes, lab protocols, puzzle boxes, card rules, repair manuals, annotated scripts.
+
+## Rescue Pass for Flat Drafts
+
+If the draft feels generic, ask:
+
+1. Could this same story explain five unrelated concepts by renaming characters? If yes, replace the setting with one whose physical rules match the concept.
+2. Does the opening create a question the reader wants answered? If no, start with a strange consequence before explaining the rule.
+3. Are characters only job titles? If yes, give the protagonist a want, fear, mistake, or deadline.
+4. Is the story secretly just a process diagram? If yes, add conflict, uncertainty, reversal, or emotional stakes.
+5. Did the reveal happen outside the story as a lecture? If yes, move the click moment into an action, object, or repeated pattern.
 
 ## Accuracy Heuristics
 
